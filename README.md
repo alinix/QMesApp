@@ -4,13 +4,12 @@
 
 基于 Android 端 `com.dyg.siginprint` v1.0.1.20 移植，HarmonyOS NEXT / API 26 原生 ArkTS 实现。
 
-## 来源与版权声明
+## 来源
 
 | 项目 | 内容 |
 | --- | --- |
 | Android 安装包 | `app-release.apk`，包名 `com.dyg.siginprint`，版本 `1.0.1.20`（由项目方提供） |
 | Android 源码 | https://gitee.com/linsoner/lcrmesapp_hz.git |
-| 参照提交 | `5a3253d`（2026-12-01「加一片箔的数量」），已逐页对照业务字段与提交逻辑 |
 
 本仓库**只记录 HarmonyOS 端的移植实现**，不包含原 Android 工程源码、安装包及服务端程序。业务逻辑、接口协议、界面设计版权归原作者及项目方所有。移植工作仅用于企业内部既有业务系统的 HarmonyOS 端适配与技术学习，不得用于商业分发或侵犯原权利人的合法权益。如原作者希望本仓库下架，请通过 Issues 联系。
 
@@ -32,7 +31,6 @@
 | RightUpgradeActivity | `pages/UpdatePage` | 版本检查，跳转华为应用市场详情页 |
 | — | `pages/PrivacyPage` | 隐私政策展示与首次启动确认 |
 
-Android 端的「材料其他入库、成品其他入库、材料调拨、产品调拨」四个页面尚未移植，HarmonyOS 首页未放置入口。
 
 ## Release 安装包
 
@@ -85,10 +83,3 @@ entry/src/main/resources/
   base/dark/element/       深浅色主题
   rawfile/                 安卓端原图资源（扫码/清空/用户/密码/下拉箭头）
 ```
-
-## 已知差异
-
-- 版本更新不再提供外部安装包下载，改为拉起应用市场详情页。
-- 首次启动需确认隐私政策，未同意前不发起业务网络请求。
-- 下拉弹窗对齐 Android `ListDialog`：全屏宽、60% 屏高、点击即时反馈 + 后台刷新。
-- 扫码使用系统 ScanKit 默认界面，无需申请相机权限。
