@@ -53,10 +53,6 @@ SHA256（`QMesApp-release-1.0.1.20.app` 为 zip 解压后的文件）：
 f1cdb031447119db248bcfe1c06836b9fd98e78ed32e97265f45c726ecba8a8f  QMesApp-debug-signed.hap
 ```
 
-- GitHub 不允许上传 `.app` 扩展名（与 macOS 应用包冲突），故 Release App Pack 以 zip 提供，解压后得到 `QMesApp-release-1.0.1.20.app`。
-- debug HAP 不能直接分发或上架；正式发布请用解压出的 `.app` 在 AGC 上传（API 26 由 DevEco/AGC 自动重新签名）。
-- 服务端接口为 HTTP 明文，需在应用内「设置服务器地址」中配置实际地址，默认 `http://114.66.28.185:37116`。
-- 隐私政策运营主体：淺笑（个人开发者），联系邮箱 `alinix@163.com`。
 
 ## 构建
 
