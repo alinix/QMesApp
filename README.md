@@ -10,10 +10,8 @@
 | --- | --- |
 | Android 安装包 | `app-release.apk`，包名 `com.dyg.siginprint`，版本 `1.0.1.20`（由项目方提供） |
 | Android 源码 | https://gitee.com/linsoner/lcrmesapp_hz.git |
-| 原作者 | linsoner `<linsoner@163.com>` |
 | 参照提交 | `5a3253d`（2026-12-01「加一片箔的数量」），已逐页对照业务字段与提交逻辑 |
 | 上游许可证 | 原仓库未提供 LICENSE 文件 |
-| HarmonyOS 移植 | alinix（淺笑），2026-12 起 |
 
 本仓库**只记录 HarmonyOS 端的移植实现**，不包含原 Android 工程源码、安装包及服务端程序。业务逻辑、接口协议、界面设计版权归原作者及项目方所有。移植工作仅用于企业内部既有业务系统的 HarmonyOS 端适配与技术学习，不得用于商业分发或侵犯原权利人的合法权益。如原作者希望本仓库下架，请通过 Issues 联系。
 
