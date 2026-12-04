@@ -43,7 +43,6 @@ Android 端的「材料其他入库、成品其他入库、材料调拨、产品
 | --- | --- | --- |
 | `QMesApp-release-1.0.1.20.app.zip` | Release App Pack，用于 AppGallery Connect 上架（解压后为 `.app`） | [下载](https://github.com/alinix/QMesApp/releases/download/v1.0.1.20/QMesApp-release-1.0.1.20.app.zip) |
 | `QMesApp-debug-signed.hap` | debug 签名 HAP，仅绑定本机调试设备可安装 | [下载](https://github.com/alinix/QMesApp/releases/download/v1.0.1.20/QMesApp-debug-signed.hap) |
-| `privacy-policy.html` | 隐私政策托管页，需部署到公网后再填入 AGC | [下载](https://github.com/alinix/QMesApp/releases/download/v1.0.1.20/privacy-policy.html) |
 
 版本：`1.0.1.20`（versionCode `10120`），包名 `com.dyg.siginprint`，设备类型 phone，API 26。
 
