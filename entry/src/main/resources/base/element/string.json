@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "签印扫码主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "签印扫码 - 裁剪车间移动作业终端"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "QMesApp"
+    }
+  ]
+}

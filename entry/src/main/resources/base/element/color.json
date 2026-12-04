@@ -1,0 +1,24 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    { "name": "page_bg", "value": "#f5f6fa" },
+    { "name": "card_bg", "value": "#ffffff" },
+    { "name": "text_main", "value": "#333333" },
+    { "name": "text_sub", "value": "#666666" },
+    { "name": "text_hint", "value": "#999999" },
+    { "name": "primary", "value": "#1677ff" },
+    { "name": "primary_container", "value": "#e6f0ff" },
+    { "name": "primary_border", "value": "#a0c4ff" },
+    { "name": "success", "value": "#07c160" },
+    { "name": "danger", "value": "#e64340" },
+    { "name": "warning", "value": "#e6a23c" },
+    { "name": "btn_blue", "value": "#1198fb" },
+    { "name": "btn_text", "value": "#333333" },
+    { "name": "table_head_bg", "value": "#cccccc" },
+    { "name": "table_head_text", "value": "#333333" },
+    { "name": "box_border", "value": "#999999" }
+  ]
+}

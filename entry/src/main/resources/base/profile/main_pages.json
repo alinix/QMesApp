@@ -1,0 +1,17 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/LoginPage",
+    "pages/ServerSetPage",
+    "pages/StockScanPage",
+    "pages/KaigongPage",
+    "pages/BaogongPage",
+    "pages/CheckScanPage",
+    "pages/CustomerLabelPage",
+    "pages/SplitPage",
+    "pages/DeviceCheckPage",
+    "pages/UpdatePage",
+    "pages/RightUpgradePage",
+    "pages/PrivacyPage"
+  ]
+}
